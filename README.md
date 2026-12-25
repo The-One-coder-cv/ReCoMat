@@ -66,7 +66,14 @@ python -c "import torch, detectron2; print('PyTorch:', torch.__version__); print
 
 The trained ReCoMat-S checkpoint is distributed separately because of its file size.
 
-After obtaining the checkpoint, place it at:
+### Download
+
+Download the official `recomat.pth` checkpoint from Baidu Netdisk:
+
+- **Download link:** [recomat.pth](https://pan.baidu.com/s/1RjQPjIj3I7Ke0XJRDkQiXQ?pwd=3c9d)
+- **Extraction code:** `3c9d`
+
+After downloading and extracting the file, place it at:
 
 ```text
 outputoftrain/
